@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Rakesh - Web, App Developer & AI Engineer">
+  <title>Rakesh | Web & App Developer | AI Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Rakesh<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <h1 class="fade-in">Hi, I'm <span class="highlight">Rakesh</span></h1>
+        <p class="typing-container fade-in delay-1">I build <span class="typed-text"></span><span class="cursor">|</span></p>
+        <div class="hero-buttons fade-in delay-2">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title fade-up">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text fade-up delay-1">
+            <p>I'm a multidisciplinary developer passionate about creating seamless digital experiences. With expertise spanning web technologies, mobile applications, and artificial intelligence, I bridge the gap between cutting-edge AI and user-centric design.</p>
+            <p>My approach combines clean architecture, performance optimization, and modern UI/UX principles to deliver products that scale and delight users.</p>
+            <a href="#contact" class="btn btn-primary fade-up delay-2">Let's Collaborate</a>
+          </div>
+          <div class="about-stats fade-up delay-2">
+            <div class="stat-card">
+              <h3>3+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+              <h3>20+</h3>
+              <p>Projects Delivered</p>
+            </div>
+            <div class="stat-card">
+              <h3>100%</h3>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title fade-up">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card fade-up delay-1">
+            <div class="skill-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>HTML5, CSS3, JavaScript, React, Next.js, Node.js, REST APIs, Responsive Design</p>
+          </div>
+          <div class="skill-card fade-up delay-2">
+            <div class="skill-icon">📱</div>
+            <h3>App Development</h3>
+            <p>React Native, Flutter, iOS & Android Deployment, State Management, Push Notifications</p>
+          </div>
+          <div class="skill-card fade-up delay-3">
+            <div class="skill-icon">🤖</div>
+            <h3>AI & Machine Learning</h3>
+            <p>Python, TensorFlow, PyTorch, LLM Integration, NLP, Computer Vision, Model Deployment</p>
+          </div>
+          <div class="skill-card fade-up delay-4">
+            <div class="skill-icon">⚙️</div>
+            <h3>Tools & DevOps</h3>
+            <p>Git, Docker, AWS, CI/CD, Figma, Agile, Testing & Performance Optimization</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title fade-up">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card fade-up delay-1">
+            <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="project-content">
+              <h3>AI-Powered Task Manager</h3>
+              <p>A smart productivity app that uses NLP to auto-categorize tasks and predict deadlines.</p>
+              <div class="tags">
+                <span>React</span><span>Python</span><span>TensorFlow</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link">Live Demo →</a>
+                <a href="#" class="link">GitHub →</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-up delay-2">
+            <div class="project-image" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);"></div>
+            <div class="project-content">
+              <h3>E-Commerce Mobile App</h3>
+              <p>Cross-platform shopping app with real-time sync, secure payments, and AR preview.</p>
+              <div class="tags">
+                <span>Flutter</span><span>Firebase</span><span>Stripe</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link">Live Demo →</a>
+                <a href="#" class="link">GitHub →</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-up delay-3">
+            <div class="project-image" style="background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);"></div>
+            <div class="project-content">
+              <h3>AI Chatbot Dashboard</h3>
+              <p>Admin interface for managing LLM-based customer support with analytics & fine-tuning.</p>
+              <div class="tags">
+                <span>Next.js</span><span>FastAPI</span><span>LangChain</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link">Live Demo →</a>
+                <a href="#" class="link">GitHub →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title fade-up">Get In Touch</h2>
+        <div class="contact-wrapper fade-up delay-1">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+          <div class="contact-info">
+            <div class="info-item">
+              <h4>📧 Email</h4>
+              <p>contact@rakesh.dev</p>
+            </div>
+            <div class="info-item">
+              <h4>📍 Location</h4>
+              <p>Open to Remote & On-site</p>
+            </div>
+            <div class="info-item">
+              <h4>🔗 Connect</h4>
+              <div class="social-links">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Rakesh. All rights reserved.</p>
+      <p class="footer-tagline">Built with precision, powered by curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
